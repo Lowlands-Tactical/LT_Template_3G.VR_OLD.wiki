@@ -13,8 +13,8 @@ Het bestaat uit twee delen:
 3) Maak in je ArmA 3 mapje de mapjes `@lt_template_base\Addons`
 
 4) Maak een bestandje genaamd `x_build.bat` en geef het de volgende inhoud:
-`del lt_template_base.pbo
-makepbo -UPX none LT_Template_Base`
+`del lt_template_base.pbo'
+'makepbo -UPX none LT_Template_Base`
 
 5) Check out [de mod gedeelte van de template](https://github.com/Lowlands-Tactical/LT_Template_Base) en plaats deze in de nieuwe addons map.
 
