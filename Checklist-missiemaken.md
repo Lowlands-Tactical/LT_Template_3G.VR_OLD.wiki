@@ -1,6 +1,6 @@
 Deze pagina zal stap voor stap uitleggen hoe je een missie met behulp van de LT_Template_3G.VR kunt maken. 
 
-* Stap 1: Download de template. [link]
+* Stap 1: Download de template. [Link](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/archive/master.zip)
 * Stap 2: Pak het .zip bestand uit en sla de inhoud (het mapje LT_Template.VR) op in de ArmA 3 map in jouw 'Mijn documenten' onder jouw Arma profielnaam in de map MPMissions. De locatie is hoogstwaarschijnlijk als volgt, waarbij [gebruikersnaam] jouw Windows(!) gebruikersnaam is en [spelernaam] jouw ArmA profielnaam is.
 
 `C:\Users\[gebruikersnaam]\Mijn Documenten\Arma 3 – Other Profiles\[spelernaam]\MPMissions\`
