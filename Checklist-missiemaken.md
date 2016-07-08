@@ -42,7 +42,7 @@ Kun je regel 286 niet vinden? Zie [hier](https://github.com/Lowlands-Tactical/LT
 
 **Overviewtext:**
 
-De overview text 
+Bij de `OverviewText` vul je na het **`=`** teken tussen de quotes (“”) nogmaals de naam van je missie, maar ditmaal zonder het "[LT-OP]"-stukje 
 
 ### Stap 7:
 ### Stap 8:
