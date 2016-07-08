@@ -15,6 +15,8 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 
 > _Mijn_missie.Chernarus - kopie_ 
 
+
+
 > Het is slim om een text-editor te gebruiken met syntax-highlighting. Voorbeelden zijn: [Sublime Text 2](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/) en [Atom](https://atom.io/).
 
 * Stap 5: 
