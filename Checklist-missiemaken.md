@@ -1,0 +1,1 @@
+Deze pagina zal stap voor stap uitleggen hoe je een missie mbv. dit template kunt maken
