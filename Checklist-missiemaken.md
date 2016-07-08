@@ -1,6 +1,5 @@
 Deze pagina zal stap voor stap uitleggen hoe je een missie met behulp van de LT_Template_3G.VR kunt maken. 
 
-### Template klaarzetten voor gebruik
 * Stap 1: Download de [Template](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/archive/master.zip).
 * Stap 2: Pak het .zip bestand uit en sla de inhoud (het mapje LT_Template.VR) op in de ArmA 3 map in jouw 'Mijn documenten' onder jouw Arma profielnaam in de map MPMissions. De locatie is hoogstwaarschijnlijk als volgt, waarbij [gebruikersnaam] jouw Windows(!) gebruikersnaam is en [spelernaam] jouw ArmA profielnaam is.
 
@@ -8,7 +7,6 @@ Deze pagina zal stap voor stap uitleggen hoe je een missie met behulp van de LT_
 
 Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” achter gezet.
 
-### Missienaam
 * Stap 3: Geef het zojuist gekopieerde mapje een naam, bij voorkeur de naam van je scenario. Laat alles vanaf de **`.`** staan. Gebruik geen spaties in de naam van het mapje, maar gebruik underscore (oftewel het **`_`** teken) in plaats daarvan. Bijvoorbeeld: _Mijn_missie.VR - kopie_ 
 
-* Stap 4: Verander vervolgens nu alles achter de **`.`**
+* Stap 4: Verander vervolgens nu alles achter de **`.`** naar het gewenste terrein. Bijvoorbeeld: _Mijn_missie.Chernarus - kopie_ 
