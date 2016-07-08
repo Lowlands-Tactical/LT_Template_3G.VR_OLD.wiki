@@ -28,7 +28,9 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 **Briefing name:**
 Verander de tekst na het **`=`** teken tussen de quotes (“”) bij `briefingName` naar de naam van je missie. **Start altijd met “[LT-OP]” en zet daarna de naam van je missie neer en eindig met het versienummer**. Bijvoorbeeld: 
 `briefingName=”[LT-OP] Mijn missie (v1)”;`
+
 Voor meer informatie over versienummering zie [hier](http://forums.lowtac.nl/showthread.php?tid=27)
+
 Kun je regel 286 niet vinden? Zie [hier](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/mission.sqm#L286-L304).
 
 **Overviewtext:**
