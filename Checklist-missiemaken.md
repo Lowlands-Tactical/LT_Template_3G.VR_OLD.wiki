@@ -34,6 +34,7 @@ Open het bestandje `mission.sqm` en scroll naar beneden naar regel 286 totdat je
 **Briefing name:**
 
 Verander de tekst na het **`=`** teken tussen de quotes (“”) bij `briefingName` naar de naam van je missie. **Start altijd met “[LT-OP]” en zet daarna de naam van je missie neer en eindig met het versienummer**. Bijvoorbeeld: 
+
 `briefingName=”[LT-OP] Mijn missie (v1)”;`
 
 Voor meer informatie over versienummering zie [hier](http://forums.lowtac.nl/showthread.php?tid=27)
@@ -42,7 +43,9 @@ Kun je regel 286 niet vinden? Zie [hier](https://github.com/Lowlands-Tactical/LT
 
 **Overviewtext:**
 
-Bij de `OverviewText` vul je na het **`=`** teken tussen de quotes (“”) nogmaals de naam van je missie, maar ditmaal zonder het "[LT-OP]"-stukje 
+Bij de `OverviewText` vul je na het **`=`** teken tussen de quotes (“”) nogmaals de naam van je missie, maar ditmaal zonder het "[LT-OP]"-stukje. Bijvoorbeeld:
+
+`overviewText="Mijn missie (v1)";`
 
 ### Stap 7:
 ### Stap 8:
