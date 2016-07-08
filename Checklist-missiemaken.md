@@ -54,9 +54,11 @@ Scroll nu naar regel 140. Daar staan ook drie elementen die je mag voorzien van 
 overviewText="*** HIER JOUW MOOIE TEKST ***";
 onLoadMission="*** HIER JOUW MOOIE TEKST ***";`
 
-Vul bij `author` jouw naam in tussen de quotes. Vul dan de `overviewText` in die je in. Deze moet gelijk zijn aan de `overviewText` in stap 6.
+Vul bij `author` jouw naam in tussen de quotes. 
 
-Als laatste vul je jouw gewenste tekst in bij `onLoadMission`. Voor uitleg over wat je hier moet invullen zie het [volgende](https://community.bistudio.com/wiki/Description.ext#onLoadMission)
+Vul dan de `overviewText` in die je in. Deze tekst wordt getoond wanneer je in het missieselectie scherm klikt op de missie. Hier wordt meestal een korte samenvatting van de missie omschreven. Voor verdere uitleg zie de BIS [wiki](https://community.bistudio.com/wiki/Description.ext#overviewText)
+
+Als laatste vul je jouw gewenste tekst in bij `onLoadMission`. Deze tekst zal dan verschijnen wanneer de missie wordt ingeladen. Voor verdere uitleg zie de BIS [wiki](https://community.bistudio.com/wiki/Description.ext#onLoadMission)
 
 Indien je dit niet kunt vinden zie [hier](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/mission.sqm#L138-L157).
 
