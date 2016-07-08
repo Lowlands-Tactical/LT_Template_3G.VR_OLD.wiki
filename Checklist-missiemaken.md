@@ -9,13 +9,11 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 
 * Stap 3: Geef het zojuist gekopieerde mapje een naam, bij voorkeur de naam van je scenario. Laat alles vanaf de **`.`** staan. Gebruik geen spaties in de naam van het mapje, maar gebruik underscore (oftewel het **`_`** teken) in plaats daarvan. Bijvoorbeeld: 
 
-> _Mijn_missie.VR - kopie_ 
+`_Mijn_missie.VR - kopie_`
 
 * Stap 4: Verander vervolgens nu alles achter de **`.`** naar het gewenste terrein. Bijvoorbeeld: 
 
-> _Mijn_missie.Chernarus - kopie_ 
-
-
+`_Mijn_missie.Chernarus - kopie_`
 
 > Het is slim om een text-editor te gebruiken met syntax-highlighting. Voorbeelden zijn: [Sublime Text 2](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/) en [Atom](https://atom.io/).
 
