@@ -1,19 +1,21 @@
 Deze pagina zal stap voor stap uitleggen hoe je een missie met behulp van de LT_Template_3G.VR kunt maken. 
 
-###* Stap 1: 
+### Stap 1: 
 Download de [Template](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/archive/master.zip).
-###* Stap 2: 
+### Stap 2: 
 Pak het .zip bestand uit en sla de inhoud (het mapje LT_Template.VR) op in de ArmA 3 map in jouw 'Mijn documenten' onder jouw Arma profielnaam in de map MPMissions. De locatie is hoogstwaarschijnlijk als volgt, waarbij [gebruikersnaam] jouw Windows(!) gebruikersnaam is en [spelernaam] jouw ArmA profielnaam is.
 
 `C:\Users\[gebruikersnaam]\Mijn Documenten\Arma 3 – Other Profiles\[spelernaam]\MPMissions\`
 
 Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” achter gezet.
 
-* Stap 3: Geef het zojuist gekopieerde mapje een naam, bij voorkeur de naam van je scenario. Laat alles vanaf de **`.`** staan. Gebruik geen spaties in de naam van het mapje, maar gebruik underscore (oftewel het **`_`** teken) in plaats daarvan. Bijvoorbeeld: 
+### Stap 3: 
+Geef het zojuist gekopieerde mapje een naam, bij voorkeur de naam van je scenario. Laat alles vanaf de **`.`** staan. Gebruik geen spaties in de naam van het mapje, maar gebruik underscore (oftewel het **`_`** teken) in plaats daarvan. Bijvoorbeeld: 
 
 `Mijn_missie.VR - kopie`
 
-* Stap 4: Verander vervolgens nu alles achter de **`.`** naar het gewenste terrein. Bijvoorbeeld: 
+### Stap 4: 
+Verander vervolgens nu alles achter de **`.`** naar het gewenste terrein. Bijvoorbeeld: 
 
 `Mijn_missie.Chernarus - kopie`
 
@@ -21,8 +23,10 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 > Het is slim om een text-editor te gebruiken met syntax-highlighting. Voorbeelden zijn: [Sublime Text 2](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/) en [Atom](https://atom.io/).
 
 
-* Stap 5: Open nu het mapje dat je net hebt vernoemt zodat je alvast wat dingen kunt aanpassen, alvorens we in ArmA 3 zelf aan de slag gaan. 
-* Stap 6: Open het bestandje `mission.sqm` en scroll naar beneden naar regel 286 totdat je bij de tekst `class intel` uitkomt. Zoals je ziet staan in regel 288 en 289 de volgende stukjes tekst: 
+### Stap 5: 
+Open nu het mapje dat je net hebt vernoemt zodat je alvast wat dingen kunt aanpassen, alvorens we in ArmA 3 zelf aan de slag gaan. 
+### Stap 6: 
+Open het bestandje `mission.sqm` en scroll naar beneden naar regel 286 totdat je bij de tekst `class intel` uitkomt. Zoals je ziet staan in regel 288 en 289 de volgende stukjes tekst: 
 
 `briefingName="*** MISSIE NAAM HIER ***";`
 `overviewText="*** JOUW SAMENVATTING HIER ***";`
