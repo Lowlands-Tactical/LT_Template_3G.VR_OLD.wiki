@@ -1,1 +1,0 @@
-This page will explain how the gear and camo system works and how you can modify it
