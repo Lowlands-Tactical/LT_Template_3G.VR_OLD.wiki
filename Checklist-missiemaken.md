@@ -15,6 +15,9 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 
 `Mijn_missie.Chernarus - kopie`
 
+
 > Het is slim om een text-editor te gebruiken met syntax-highlighting. Voorbeelden zijn: [Sublime Text 2](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/) en [Atom](https://atom.io/).
 
-* Stap 5: 
+
+* Stap 5: Open nu het mapje dat je net hebt vernoemt zodat je alvast wat dingen kunt aanpassen, alvorens we in ArmA 3 zelf aan de slag gaan. 
+* Stap 6: Open het bestandje `mission.sqm` en scroll naar beneden totdat je bij de tekst `class intel` uitkomt
