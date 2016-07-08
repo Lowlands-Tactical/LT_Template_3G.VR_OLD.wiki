@@ -24,3 +24,5 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 * Stap 7: Verander de tekst na het **`=`** teken tussen de quotes (“”) bij `briefingName`. Start altijd met “[LT-OP]” en zet daarna de naam van je missie neer en eindig met het versienummer. Bijvoorbeeld: 
 `briefingName=”[LT-OP] Mijn missie (v1)”;`
 Voor meer informatie over versienummering zie [hier](http://forums.lowtac.nl/showthread.php?tid=27)
+* Stap 8: Verander de tekst na het “=”-teken tussen de quotes (“”) bij overviewText
+* Stap 9: 
