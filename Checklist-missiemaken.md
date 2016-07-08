@@ -63,6 +63,7 @@ Als laatste vul je jouw gewenste tekst in bij `onLoadMission`. Deze tekst zal da
 Indien je dit niet kunt vinden zie [hier](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/mission.sqm#L138-L157).
 
 ### Stap 8:
+Geef jezelf een schouderklopje, je kunt ArmA 3 gaan opstarten...
 ### Stap 9:
 ### Stap 10:
 ### Stap 11:
