@@ -21,4 +21,6 @@ Omdat het mapje al bestaand wordt er door Windows automatisch “ - kopie” ach
 
 * Stap 5: Open nu het mapje dat je net hebt vernoemt zodat je alvast wat dingen kunt aanpassen, alvorens we in ArmA 3 zelf aan de slag gaan. 
 * Stap 6: Open het bestandje `mission.sqm` en scroll naar beneden naar regel 138 totdat je bij de tekst `class intel` uitkomt. Zie ook [hier](https://github.com/Lowlands-Tactical/LT_Template_3G.VR/blob/master/mission.sqm#L138-L157)
-* Stap 7: 
+* Stap 7: Verander de tekst na het **`=`** teken tussen de quotes (“”) bij `briefingName`. Start altijd met “[LT-OP]” en zet daarna de naam van je missie neer en eindig met het versienummer. Bijvoorbeeld: 
+`briefingName=”[LT-OP] Mijn missie (v1)”;`
+Voor meer informatie over versienummering zie [hier](http://forums.lowtac.nl/showthread.php?tid=27)
