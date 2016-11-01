@@ -1,1 +1,0 @@
-Op deze pagina wordt uitgelegd hoe het camouflage en gear-systeem werkt en hoe je dit kunt aanpassen.
